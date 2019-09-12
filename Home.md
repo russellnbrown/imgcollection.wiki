@@ -8,15 +8,11 @@ ImgCollection is a database created from a collection of images. It allows searc
 
 A number of years ago I wrote a c++ application to create the database and perform the searches. When I got into Java programming I decided to do the same thing in Java just to compare speeds etc. 
 
-**What were the results**
+This gradually grew to include C, C# & Python and some test tools & some image viewers, i'll go into those later.
 
-Can't really remember, but I'm pretty sure C++ was faster.
+**The initial C++ vs. Java results**
 
-**Thats not particularly useful then** 
-
-True, so I decided to rewrite both the C++ & Java version to use a common database format and to include some proper timings.
-
-The database file format is described on another page, the timings were:
+These speeds show the times to create, save, load & search the database. The image collection used is 100,000 images spread over 100 directories, occupying approx 2.15GB disk space. 
 
 ![Speed Tests](https://github.com/russellnbrown/imgcollection/blob/master/testing/speeds1.PNG)
 
