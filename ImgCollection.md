@@ -1,4 +1,3 @@
-# ImgCollection
 
 **What is it ?**
 
