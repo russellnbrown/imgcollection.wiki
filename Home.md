@@ -16,9 +16,10 @@ Can't really remember, but I'm pretty sure C++ was faster.
 
 True, so I decided to rewrite both the C++ & Java version to use a common database format and to include some proper timings.
 
-The database file format id described on another page, the timings were :-
+The database file format is described on another page, the timings were:
 
-![initial timings](https://github.com/russellnbrown/imgcollection/testing/speeds1.png)
+![Speed Tests](testing/speeds1.png)
+
 
 
 
