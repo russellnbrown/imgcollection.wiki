@@ -7,7 +7,7 @@ ImgCollection is a database created from a collection of images. It allows searc
 
 A number of years ago I wrote a c++ application to create the database and perform the searches. When I got into Java programming I decided to do the same thing in Java just to compare speeds etc. 
 
-This gradually grew to include C, C# & Python and some test tools & some image viewers, i'll go into those later.
+This gradually grew to include C, C# & Python and some test tools & some image viewers, oh, and then some assembler just because. I'll go into those later.
 
 **The initial C++ vs. Java results**
 
