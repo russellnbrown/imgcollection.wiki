@@ -16,6 +16,6 @@ These speeds show the times to create, save, load & search the database. The ima
 
 ![Speed Tests](https://github.com/russellnbrown/imgcollection/blob/master/testing/speeds1.PNG)
 
-
+The create timings aren't particularly useful as they obviously rely heavily on the library used to process the image files. In this case I used <a href="http://freeimage.sourceforge.net/">freeimage</a> for C++ and javax.imageio for Java. 
 
 
