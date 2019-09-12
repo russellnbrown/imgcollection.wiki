@@ -18,7 +18,7 @@ True, so I decided to rewrite both the C++ & Java version to use a common databa
 
 The database file format is described on another page, the timings were:
 
-![Speed Tests](testing/speeds1.png)
+![Speed Tests](https://github.com/russellnbrown/imgcollection/blob/master/testing/speeds1.PNG)
 
 
 
