@@ -12,6 +12,8 @@ To search the collection
 
 -s <collection name> <file to be searched for>
 
+All paths can be absolute or relative to current location.
+
 Where <collection name> is as above, and <file to be searched for> is the path of an image files which is used to search the collection.
 
 **Output**
@@ -20,4 +22,9 @@ Creating the collection will simply output the time taked to create the collecti
 
 The closeness is explained [here](https://github.com/russellnbrown/imgcollection/wiki/Closeness-value)
 
+**Examples**
+
+C++    : cpp_build_search.exe -c set1.db /Path/To/Images<br>
+C      : c_build_search.exe -c set1.db /Path/To/Images<br>
+Python : python py_build_search.py -c set1.db /Path/To/Images<br>
 
