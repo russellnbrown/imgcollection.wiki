@@ -17,12 +17,12 @@ Named dirs.txt, it contains a root directory in the first line. Subsequent lines
 
 *eg.*
 
-C:/TestEnvironments/img/testfiles
-2043925204,/
-35334824,/1
-752152529,/10
-86239628,/100
-1540611911,/11
+_C:/TestEnvironments/img/testfiles_
+_2043925204,/_
+_35334824,/1_
+_752152529,/10_
+_86239628,/100_
+_1540611911,/11_
 
 **Files**
 
@@ -34,10 +34,10 @@ Named files.txt, it contains three columns describing the image files:
 
 *eg*
 
-35334824,1948141678,file_1000.jpg
-35334824,1959788281,file_100.jpg
-35334824,262671389,file_10.png
-35334824,130030753,file_1.png
+_35334824,1948141678,file_1000.jpg_
+_35334824,1959788281,file_100.jpg_
+_35334824,262671389,file_10.png_
+_35334824,130030753,file_1.png_
 
 **Images**
 
