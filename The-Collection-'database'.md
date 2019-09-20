@@ -17,12 +17,12 @@ Named dirs.txt, it contains a root directory in the first line. Subsequent lines
 
 *eg.*
 
-_C:/TestEnvironments/img/testfiles_
-_2043925204,/_
-_35334824,/1_
-_752152529,/10_
-_86239628,/100_
-_1540611911,/11_
+C:/TestEnvironments/img/testfiles<br>
+2043925204,/<br>
+35334824,/1<br>
+752152529,/10<br>
+86239628,/100<br>
+1540611911,/11<br>
 
 **Files**
 
@@ -32,12 +32,12 @@ Named files.txt, it contains three columns describing the image files:
 2. The crc32 hash of the image associated with the file ( links to the images.bin crc32 hash )
 3. The file name
 
-*eg*
+*eg.*
 
-_35334824,1948141678,file_1000.jpg_
-_35334824,1959788281,file_100.jpg_
-_35334824,262671389,file_10.png_
-_35334824,130030753,file_1.png_
+35334824,1948141678,file_1000.jpg<br>
+35334824,1959788281,file_100.jpg<br>
+35334824,262671389,file_10.png<br>
+35334824,130030753,file_1.png<br>
 
 **Images**
 
