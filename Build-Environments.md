@@ -1,0 +1,19 @@
+**C++**
+
+This is built with Visual Studio 2019.  It is dependant on the FreeImage library available [here](http://freeimage.sourceforge.net/). 
+
+Source is available [here](https://github.com/russellnbrown/imgcollection/tree/master/cpp_build_scan)
+The included .sln file will build Debug32/Relase32/Release64 versions.
+
+The FreeImage library was built separately and the thirdparty directory contains matching versions. If you wish to build it locally make sure you set the 'FREEIMAGE_LIB' compile definition to build a static version. You will also need to build the FreeImagePlus library.
+
+**C**
+
+This is built with Visual Studio 2019. Uses the same FreeImage library used by C++. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/c_build_scan)
+
+**Python**
+
+This is built with Visual Studio 2019 using the Python plugin. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module.
+
+
+
