@@ -15,5 +15,8 @@ This is built with Visual Studio 2019. Uses the same FreeImage library used by C
 
 This is built with Visual Studio 2019 using the Python plugin. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module.
 
+**Java**
 
+This is built with Netbeans 10. It uses JavaFX 12. This is no-longer included in Netbeans and has to be downloaded and included separately. Instructions are [here](https://openjfx.io/openjfx-docs/#IDE-NetBeans)
+Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/java_build_scan) and includes the Netbeans project files.
 
