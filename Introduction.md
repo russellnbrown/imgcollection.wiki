@@ -25,5 +25,5 @@ As you  might expect c++ comes out on top, but it was a little unexpected to fin
 
 These speeds show the times to create & save the database, but these timings aren't particularly useful as they obviously rely heavily on the library used to process the image files. In this case I used <a href="http://freeimage.sourceforge.net/">freeimage</a> for C++, javax.imageio for Java & Pillow for Python. 
 
-![Speed Tests](https://github.com/russellnbrown/imgcollection/blob/master/testing/create1.PNG)
+![Build Tests](https://github.com/russellnbrown/imgcollection/blob/master/testing/create1.PNG)
 
