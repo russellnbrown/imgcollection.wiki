@@ -24,9 +24,9 @@ The closeness is explained [here](https://github.com/russellnbrown/imgcollection
 
 **Examples**
 <pre>
-C++    : **cpp_build_search.exe -c set1.db /Path/To/Images**<br>
-C      : **c_build_search.exe -c set1.db /Path/To/Images**<br>
-Python : **python py_build_search.py -c set1.db /Path/To/Images**<br>
-Java   : **java -jar java_build_search.jar -c set1.db /Path/To/Images**<br>
+C++    : cpp_build_search.exe -c set1.db /Path/To/Images<br>
+C      : c_build_search.exe -c set1.db /Path/To/Images<br>
+Python : python py_build_search.py -c set1.db /Path/To/Images<br>
+Java   : java -jar java_build_search.jar -c set1.db /Path/To/Images<br>
 </pre>
 
