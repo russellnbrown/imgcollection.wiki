@@ -1,13 +1,19 @@
 
 **What is it ?**
 
-ImgCollection is a database created from a collection of images. It allows searching of the database to find matching images. Matching images are sorted in order of closeness with exact matches first and then similar images. 
+ImgCollection is an image collection database created from a set of images. It allows searching of the collection to find matching images. Matching images are sorted in order of closeness with exact matches first and then similar images. 
+
+It can be integrated into other applications, such as an image browser, to provide fast thumbnails & search capabilities. 
 
 **Why ?**
 
-A number of years ago I wrote a c++ application to create the database and perform the searches. When I got into Java programming I decided to do the same thing in Java just to compare speeds etc. 
+A number of years ago I wrote a c++ application to create the database and perform the searches. When I got into Java programming I decided to do the same thing in Java just to compare speeds etc and also provide a jfx image viewer with image searching built in. 
 
-This gradually grew to include C, C# & Python and some test tools & some image viewers, oh, and then some assembler just because. I'll go into those later.
+This gradually grew to include C, C# & Python and some test tools & some more image viewers, oh, and then some assembler just because. I'll go into those later.
+
+**The 'Database'**
+
+The database is actually just a collection of 3 files. It's format is described here and is the save for each software platform, so a collection can be created by Python and searched by Java etc etc.
 
 **The initial C++ vs. Java vs. Python results**
 
