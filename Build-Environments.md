@@ -7,7 +7,7 @@ The included .sln file will build Debug32/Relase32/Release64 versions.
 
 The FreeImage library was built separately and the thirdparty directory contains matching versions. If you wish to build it locally make sure you set the 'FREEIMAGE_LIB' compile definition to build a static version. You will also need to build the FreeImagePlus library.
 
-**C**
+**C** (a work in progress)
 
 This is built with Visual Studio 2019. Uses the same FreeImage library used by C++. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/c_build_scan)
 
