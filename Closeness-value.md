@@ -1,5 +1,11 @@
 **How it is calculated**
 
+In the basic xx_build_search versions of the software, the closeness is calculated a a simple absolute delta of each of the RGB values for each pixel. This is very simple but can be improved upon. 
+
+Some of the later examples ( to be uploaded ) use a number of different approaches:-
+
+Weighted - Each RGB value is given a different weight depending upon how the eye perceives colour, for instance, differences in blue are harder to see and blue is given a lower weight.<br>
+Greyscale- Each RGB value is converted to a grayscale value and the delta of that used instead.
 
 
 **Examples**
