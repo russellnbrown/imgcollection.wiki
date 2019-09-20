@@ -13,7 +13,7 @@ This gradually grew to include C, C# & Python and some test tools & some more im
 
 **The 'Database'**
 
-The database is actually just a collection of 3 files. It's format is described here and is the save for each software platform, so a collection can be created by Python and searched by Java etc etc.
+The database is actually just a collection of 3 files. It's format is described [here](https://github.com/russellnbrown/imgcollection/wiki/The-Collection-'database') and is the save for each software platform, so a collection can be created by Python and searched by Java etc etc.
 
 **The initial C++ vs. Java vs. Python results**
 
