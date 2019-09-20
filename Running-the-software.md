@@ -18,6 +18,6 @@ Where <collection name> is as above, and <file to be searched for> is the path o
 
 Creating the collection will simply output the time taked to create the collection. The searching will result in a list of files matching the image searched for and a 'closeness' value. The list is in order of 'closeness' with exact matches having a closeness of '0' and the others increasing from 0.
 
-The closeness is explained 
+The closeness is explained [here](https://github.com/russellnbrown/imgcollection/wiki/Closeness-value)
 
 
