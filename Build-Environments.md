@@ -38,7 +38,7 @@ To search: `c_build_search.exe -s <database location/> <file to find>`
 
 ## C#
 
-The C# version can only be built for windows open the .sln file with Visual Studio 19 or later. 
+The C# version can only be built for windows. Open the .sln file with Visual Studio 19 or later. 
 
 Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/cs_build_scan)
 
@@ -50,10 +50,22 @@ To search: `cs_build_search.exe -s <database location/> <file to find>`
 
 ## Python
 
-This is built with Visual Studio 2019 using the Python plugin. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module.
+This is built with Visual Studio 2019 using the Python plugin. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module which is a _replacement _for PIL. It can't be used in conjunction with PIL. 
 
-**Java**
+There is a Visual Studio solution available, but this isn't a requirement, although it is useful for debugging.
+
+To create: `python  pimage.py -c <database location> <collection location>`  
+To search: `python  pimage.py -s <database location> <file to find>`
+
+## Java
 
 This is built with Netbeans 10. It uses JavaFX 12. This is no-longer included in Netbeans and has to be downloaded and included separately. Instructions are [here](https://openjfx.io/openjfx-docs/#IDE-NetBeans)
 Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/java_build_scan) and includes the Netbeans project files.
+
+There are a couple of other thirdparty libraries which are included in the thirdparty directory. The resultant jar & libraries are put under the 'dist' directory. This works under windows and linux.
+
+### Running
+
+To create: `java -jar jimage.jar -c <database location> <collection location>`  
+To search: `java -jar jimage.jar -s <database location> <file to find>`
 
