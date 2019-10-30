@@ -10,4 +10,4 @@ The images themselves are just random shapes & colours & formats (png & jpg ).
 
 This is a really simple C# WPF application to display the first 150 images in a database. It only displays the thumbnails in the images.bin file as the other files are simple text files. It is useful as a check that the image part of the database is created OK.
 
-**usage:** cs_view  <database location> 
+**usage:** `cs_view  <database location>` 
