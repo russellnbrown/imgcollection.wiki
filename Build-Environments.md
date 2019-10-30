@@ -50,9 +50,11 @@ To search: `cs_build_search.exe -s <database location/> <file to find>`
 
 ## Python
 
-This is built with Visual Studio 2019 using the Python plugin. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module which is a _replacement _for PIL. It can't be used in conjunction with PIL. 
+This runs on Windows or Linux. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module which is a _replacement _for PIL. It can't be used in conjunction with PIL. 
 
 There is a Visual Studio solution available, but this isn't a requirement, although it is useful for debugging.
+
+### Running
 
 To create: `python  pimage.py -c <database location> <collection location>`  
 To search: `python  pimage.py -s <database location> <file to find>`
