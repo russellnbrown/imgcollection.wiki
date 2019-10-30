@@ -36,6 +36,18 @@ To create : `c_build_search.exe -c <database location/> <collection location>`
 
 To search: `c_build_search.exe -s <database location/> <file to find>`
 
+## C#
+
+The C# version can only be built for windows open the .sln file with Visual Studio 19 or later. 
+
+Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/cs_build_scan)
+
+### Running
+
+To create : `cs_build_search.exe -c <database location/> <collection location>`  
+
+To search: `cs_build_search.exe -s <database location/> <file to find>`
+
 ## Python
 
 This is built with Visual Studio 2019 using the Python plugin. Source is [here](https://github.com/russellnbrown/imgcollection/tree/master/py_build_scan) The Python environment is 3.6(64bit). You will need to install the Pillow module.
