@@ -18,7 +18,7 @@ Some time ago I wrote the image search as a C++ program. When I started programm
 
 The database is actually just a collection of 3 files. It's format is described [here](https://github.com/russellnbrown/imgcollection/wiki/The-Collection-'database') and is the same for each software platform, so a collection can be created by Python and searched by Java etc etc.
 
-There is a c++ [here](https://github.com/russellnbrown/imgcollection/tree/master/cpp_library) which uses MySQL as the database. However, this is much slower ( 10 times ) in saving / loading data from a real database. 
+There is a c++ library version [here](https://github.com/russellnbrown/imgcollection/tree/master/cpp_library) which uses MySQL as the database. However, this is much slower ( 10 times ) in saving / loading data from a real database. 
  
 **How do the different versions compare speed-wise**
 
